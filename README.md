@@ -4,8 +4,6 @@ C++20とOpenCVで実装した画像変換エンジンを、WebAssembly（WASM）
 
 **公開デモ（ブラウザ内変換）：** https://svg.art-full-stack.com/
 
-**AWS版（サーバー側変換）：** https://aws-svg.art-full-stack.com/
-
 ## 概要
 
 PNG・JPEG形式のラスター画像をSVG形式のベクター画像に変換するWebアプリです。
