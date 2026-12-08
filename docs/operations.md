@@ -1,5 +1,7 @@
 # SVG App 運用手順書
 
+> **AWS版は2026年12月に公開を終了した。** 本書は公開していたときの運用手順の記録である。EC2インスタンス、DNSレコード、CloudWatchアラーム、デプロイ用のIAMユーザーとGitHub Secretsは削除済みで、デプロイのワークフローは無効化している。以下の手順は現在は実行できない。
+
 ## 1. 目的
 
 本書では、SVG画像変換アプリのAWS環境について、デプロイ、稼働確認、ログ確認、障害対応、費用管理の手順を記録する。
@@ -9,7 +11,7 @@
 ### 公開URL
 
 - Cloudflare Pages版: https://svg.art-full-stack.com/
-- AWS版: https://aws-svg.art-full-stack.com/
+- AWS版（公開終了）: https://aws-svg.art-full-stack.com/
 
 ### AWS環境
 
@@ -132,7 +134,7 @@ sudo bash scripts/deploy-backend.sh "$PREVIOUS" "$(git rev-parse HEAD)"
 SSH接続の例:
 
 ```bash
-ssh ubuntu@54.252.250.180
+ssh ubuntu@<EC2のパブリックIPアドレス>
 ```
 
 SSHを使用する場合は、適切な秘密鍵とアクセス権限が必要。秘密鍵をGitリポジトリに保存しない。
@@ -263,7 +265,7 @@ Go APIやC++ gRPCサーバーのログは、それぞれのComposeプロジェ�
 
 ## 12. 関連リンク
 
-- AWS版: https://aws-svg.art-full-stack.com/
+- AWS版（公開終了）: https://aws-svg.art-full-stack.com/
 - Cloudflare Pages版: https://svg.art-full-stack.com/
 - GitHubリポジトリ: https://github.com/TakahiroNago/svg-web
 - GitHub Actions: https://github.com/TakahiroNago/svg-web/actions
